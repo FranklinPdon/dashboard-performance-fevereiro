@@ -1,0 +1,118 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A11501C1-0DE3-BAE5-47E3-5AB8E27D6DA4" name="FUNCIONARIOS">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:22:46 UTC</createdTime>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CD_FUNCIONARIO" id="173A114A-E7C9-7AD7-762C-0BC382CE0CE8">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:23:04 UTC</createdTime>
+<commentInRDBMS><![CDATA[CODIGO DO FUNCIONARIO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NM_FUNCIONARIO" id="B78A7A70-942E-4B65-ECA6-3775F221429F">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:23:30 UTC</createdTime>
+<commentInRDBMS><![CDATA[NNOEM DO FUNCIONARIO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NM_SOBRENOME" id="28EC0A31-EA7C-61F6-C98C-1621C9DAF12E">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:24:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[SOBRENOME DO FUNCIONARIO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>60</dataTypeSize>
+<ownDataTypeParameters>60,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NU_TELEFONE" id="1024156C-4AF2-4C52-E0CD-744B53231872">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:24:29 UTC</createdTime>
+<commentInRDBMS><![CDATA[TELEFONE FUNCIONARIO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="DT_NASCIMENTO" id="07883449-DF49-D069-496C-2F5D6DDBB004">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:25:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[DATA DE NASCIMENTO DO FUNCIONARIO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="CD_DEPARTAMENTO" id="B637955B-E861-2F8D-B4FC-2B4C6850DAF6">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:37:09 UTC</createdTime>
+<generatorID>2638F91E-C94C-C040-FA02-FF0C450A6A52</generatorID>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<referedAttribute>B17151B7-71FF-9462-30A8-D8F037A0FD2C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="168BDD5A-3420-A74B-C4E9-931E1FFA48A7" name="FUNCIONARIOS PK">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:23:27 UTC</createdTime>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>173A114A-E7C9-7AD7-762C-0BC382CE0CE8</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

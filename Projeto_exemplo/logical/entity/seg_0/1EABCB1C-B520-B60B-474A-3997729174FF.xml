@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="1EABCB1C-B520-B60B-474A-3997729174FF" name="DEPARTAMENTOS">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:28:15 UTC</createdTime>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="CD_DEPARTAMENTO" id="B17151B7-71FF-9462-30A8-D8F037A0FD2C">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:28:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[CODIGO DO DEPARTAMENTO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NM_DEPARTAMENTO" id="939302DA-B379-8908-E0AE-1058DF46DFBF">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:29:32 UTC</createdTime>
+<commentInRDBMS><![CDATA[NOME DO DEPARTAMENTO]]></commentInRDBMS>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="50C066C1-9FF5-002F-9232-C489103A5D3E" name="DEPARTAMENTOS PK">
+<createdBy>franklin</createdBy>
+<createdTime>2022-04-05 19:29:14 UTC</createdTime>
+<ownerDesignName>Projeto_exemplo</ownerDesignName>
+<engineerTo>
+<item key="7D8270AD-6E90-30F4-7C9A-03A549135101" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>B17151B7-71FF-9462-30A8-D8F037A0FD2C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
