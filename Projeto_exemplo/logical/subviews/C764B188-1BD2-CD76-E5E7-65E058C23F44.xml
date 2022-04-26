@@ -16,11 +16,11 @@
 <objectViews>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="1EABCB1C-B520-B60B-474A-3997729174FF" otype="Entity" vid="626E9E00-6DFD-5D9E-CEA0-5110BD58B56A">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="410" y="63" width="170" height="90"/>
+<bounds x="410" y="81" width="262" height="74"/>
 </OView>
 <OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="A11501C1-0DE3-BAE5-47E3-5AB8E27D6DA4" otype="Entity" vid="CA52067D-FF5D-67A6-A4D3-1AC5FF9C6A82">
 <hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
-<bounds x="56" y="46" width="234" height="142"/>
+<bounds x="56" y="46" width="249" height="130"/>
 </OView>
 </objectViews>
 <connectors>
@@ -29,8 +29,8 @@
 <backgroundColor>-16777216</backgroundColor>
 <lineWidth>1</lineWidth>
 <points>
-<point x="410" y="123"/>
-<point x="290" y="123"/>
+<point x="410" y="118"/>
+<point x="305" y="118"/>
 </points>
 </Connector>
 </connectors>
